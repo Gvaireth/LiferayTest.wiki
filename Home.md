@@ -5,7 +5,7 @@ This project is a proof of concept of Liferay integration with Spring
 
 # Overview
 
-Liferay is a web portal and it seems to be heavy and difficult to use and cumbersome in comparison with Magnolia or Hippo CMS. I’ve heard several negative opinions about Liferay, is there any particular reason to use it over Magnolia CMS?
+Liferay is a web portal and it seems to be heavy, difficult to use and cumbersome in comparison with Magnolia or Hippo CMS. I’ve heard several negative opinions about Liferay, is there any particular reason to use it over Magnolia CMS?
 
 There is no Pluralsight material available on Liferay (nor Magnolia for that matter)
 
