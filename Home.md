@@ -1,6 +1,5 @@
-Welcome to the LiferayTest wiki!
 
-# Liferay investigation thoughts / resources / Proof of Concept
+# Liferay investigation thoughts, resources and Proof of Concept
 
 # Overview
 
@@ -99,37 +98,40 @@ This one looks decent, but it’s for 6.2 version: https://github.com/psvehla/li
 I’ve created my own repo with Proof of Concept available at: https://github.com/Gvaireth/LiferayTest, 
 Approximate steps I did are as follows:
 
-•	Create a standard Spring web application (with a help of Spring initializr)
-•	Package as war
-•	Project facets in Eclipse: Java 8, Dynamic Web Module
-•	Tweak Application with suitable annotations and implement SpringBootServletInitializer
-•	Prepare a controller with a mapping to hello world jsp page
-•	Configure deployment on external Tomcat 8, set context, deployment assembly directories
-•	Run maven install, publish and check if spring context loads and if the page responds, the start page should be available under: http://localhost:8080/LiferayTest/start, assuming you have the same port and context configured
-•	If jsp is displayed unparsed, add tomcat-embed-jasper to pom
-•	Add com.liferay.portal.kernel dependency to pom
-•	Add spring-webmvc-portlet to pom
-•	Add context param specifying spring-portlet.xml location
-•	Create portlet.xml under WEB-INF
-•	Create spring-portlet.xml Under WEB-INF
+* Create a standard Spring web application (with a help of Spring initializr)
+* Package as war
+* Project facets in Eclipse: Java 8, Dynamic Web Module
+* Tweak Application with suitable annotations and implement SpringBootServletInitializer
+* Prepare a controller with a mapping to hello world jsp page
+* Configure deployment on external Tomcat 8, set context, deployment assembly directories
+* Run maven install, publish and check if spring context loads and if the page responds, the start page should be available under: http://localhost:8080/LiferayTest/start, assuming you have the same port and context configured
+* If jsp is displayed unparsed, add tomcat-embed-jasper to pom
+* Add com.liferay.portal.kernel dependency to pom
+* Add spring-webmvc-portlet to pom
+* Add context param specifying spring-portlet.xml location
+* Create portlet.xml under WEB-INF
+* Create spring-portlet.xml Under WEB-INF
 
 ## Todo
-•	Display something using actual portlet
-•	Use LiferayPortlet on top of standard portlets
-•	Display something that uses some interesting Liferay specific features
-•	Integrate with database vis Hibernate
+* Display something using actual portlet
+* Use LiferayPortlet on top of standard portlets
+* Display something that uses some interesting Liferay specific features
+* Integrate with database vis Hibernate
 
 # Tools
 
 There is a Liferay plugin for Eclipse (Liferay IDE 3.0.0), adding some new project options, new perspectives and migration from 6 to 7 problems view (if their only view is for problems, it’s not a good sign…)
+
 http://www.opensource-techblog.com/2012/07/configure-liferay-with-eclipse.html
+
 There is also a preinstalled package, proudly called Liferay IDE
+
 https://web.liferay.com/downloads/liferay-projects/liferay-ide
 
 # Summary:
 
 Liferay seems to be overly heavy, complex and based on several mostly obsolete technologies. After research, I’ve encountered mostly negative opinions about it, while opinions on similar, but newer framework, Magnolia CMS were mostly positive. Also many people didn’t even hear of Liferay while having some knowledge of Magnolia. 
-My strong recommendation is to consider using Magnolia CMS instead of Liferay. 
+My strong recommendation for this moment is to consider using Magnolia CMS instead of Liferay. 
 
 Paweł Zajączkowski
 
