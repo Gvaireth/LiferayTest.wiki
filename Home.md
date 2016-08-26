@@ -1,5 +1,7 @@
 
-# Liferay investigation thoughts, resources and Proof of Concept
+# Liferay Proof of Concept
+
+This project is a proof of concept of Liferay integration with Spring
 
 # Overview
 
@@ -7,17 +9,25 @@ Liferay is a web portal and it seems to be heavy and difficult to use and cumber
 
 There is no Pluralsight material available on Liferay (nor Magnolia for that matter)
 
-Article on differences between portal and CMS: http://www.cmswire.com/cms/web-cms/portals-vs-web-cms-whats-the-difference-013713.php
+Article on differences between portal and CMS:
 
-Business overview: https://www.youtube.com/watch?v=WP6MdpCW3sU
+ http://www.cmswire.com/cms/web-cms/portals-vs-web-cms-whats-the-difference-013713.php
+
+Business overview: 
+
+https://www.youtube.com/watch?v=WP6MdpCW3sU
 
 # Technicalities
+
+## OSGI
 
 Liferay uses OSGI modular architecture, so in theory it should be extendable in a standard way, info:
 
 https://www.osgi.org/developer/
 
 https://dev.liferay.com/develop/tutorials/-/knowledge_base/7-0/osgi-and-modularity
+
+## Portlets
 
 To deliver the content, portlet standard is used, info:
 
@@ -31,10 +41,10 @@ https://dev.liferay.com/develop/tutorials/-/knowledge_base/7-0/liferay-mvc-portl
 
 http://www.opensource-techblog.com/2012/07/create-liferay-portlet.html
 
-Apparently, portlet have unfavorable opinion in the community:
-•	portlets require you to write special code that can only be hosted and run in a special server;
-•	every portlet server vendor has custom extensions/configurations/additional abilities so it's not trivial to change server vendors;
-•	portlets seem to be overly complex to cover functionality that 90% of people wanting to use it don't need
+Apparently, portlet have unfavorable opinion in the community, to quote:
+* portlets require you to write special code that can only be hosted and run in a special server;
+* every portlet server vendor has custom extensions/configurations/additional abilities so it's not trivial to change server vendors;
+* portlets seem to be overly complex to cover functionality that 90% of people wanting to use it don't need
 
 Portlets feel as if they were designed for the state of web development as it was in the mid to late 90s (pre-AJAX). But they are ill-suited for today's web development environments (AJAX, single-page rich web apps, etc.) that assume you have complete control of the request/response cycle.
 
@@ -67,7 +77,9 @@ Liferay has its own mvc framework, but can be used with Spring instead. An examp
 
 https://www.youtube.com/watch?v=INZWuhOhzMw
 
-Example tutorial on Spring MVC integration (low quality audio and burdensome accent though): https://www.youtube.com/watch?v=P8H4CvL4mzA
+Example tutorial on Spring MVC integration (low quality audio and burdensome accent though): 
+
+https://www.youtube.com/watch?v=P8H4CvL4mzA
 
 Spring MVC integration articles / tutorials / guides:
 
@@ -85,25 +97,31 @@ Even older (published in 2012), for Liferay 6.1 but looks quite exhaustive:
 
 http://www.opensource-techblog.com/2012/09/spring-mvc-portlet-in-liferay.html
 
-Reportedly, it’s difficult or impossible to integrate Liferay with Spring boot embedded server, therefore external server might be required (as stated in Nortel document)
+Reportedly, it’s difficult or impossible to integrate Liferay with Spring boot embedded server, therefore external server might be required.
 
-Some maven artifacts: https://mvnrepository.com/artifact/com.liferay.portal/com.liferay.portal.kernel/2.0.0
+Some maven artifacts:
+ https://mvnrepository.com/artifact/com.liferay.portal/com.liferay.portal.kernel/2.0.0
 
-There are some examples of integration on GitHub: https://github.com/search?utf8=%E2%9C%93&q=liferay+spring
+There are some examples of integration on GitHub: 
+https://github.com/search?utf8=%E2%9C%93&q=liferay+spring
 
-This one looks decent, but it’s for 6.2 version: https://github.com/psvehla/liferay-spring-mvc-portlet
+This one looks decent, but it’s for 6.2 version: 
+https://github.com/psvehla/liferay-spring-mvc-portlet
 
 # Proof of Concept
 
-I’ve created my own repo with Proof of Concept available at: https://github.com/Gvaireth/LiferayTest, 
-Approximate steps I did are as follows:
+I’ve created my own repo with Proof of Concept available at: 
 
-* Create a standard Spring web application (with a help of Spring initializr)
+https://github.com/Gvaireth/LiferayTest, 
+
+Approximate steps I performed are as follows:
+
+* Create a standard Spring web application (with a help of Spring Initializr online tool)
 * Package as war
 * Project facets in Eclipse: Java 8, Dynamic Web Module
 * Tweak Application with suitable annotations and implement SpringBootServletInitializer
 * Prepare a controller with a mapping to hello world jsp page
-* Configure deployment on external Tomcat 8, set context, deployment assembly directories
+* Configure deployment on external Tomcat 8, set context and deployment assembly directories
 * Run maven install, publish and check if spring context loads and if the page responds, the start page should be available under: http://localhost:8080/LiferayTest/start, assuming you have the same port and context configured
 * If jsp is displayed unparsed, add tomcat-embed-jasper to pom
 * Add com.liferay.portal.kernel dependency to pom
@@ -113,10 +131,10 @@ Approximate steps I did are as follows:
 * Create spring-portlet.xml Under WEB-INF
 
 ## Todo
-* Display something using actual portlet
+* Display something using actual portlet instead of Spring MVC
 * Use LiferayPortlet on top of standard portlets
 * Display something that uses some interesting Liferay specific features
-* Integrate with database vis Hibernate
+* Integrate with database via Hibernate framework
 
 # Tools
 
@@ -130,8 +148,9 @@ https://web.liferay.com/downloads/liferay-projects/liferay-ide
 
 # Summary:
 
-Liferay seems to be overly heavy, complex and based on several mostly obsolete technologies. After research, I’ve encountered mostly negative opinions about it, while opinions on similar, but newer framework, Magnolia CMS were mostly positive. Also many people didn’t even hear of Liferay while having some knowledge of Magnolia. 
-My strong recommendation for this moment is to consider using Magnolia CMS instead of Liferay. 
+Liferay seems to be overly heavy, complex and based on several mostly obsolete technologies. After doing some research, I’ve encountered mostly negative opinions about it, while opinions on similar, but newer framework, Magnolia CMS were mostly positive. Also many people didn’t even hear of Liferay while having some knowledge of Magnolia.
+ 
+My strong recommendation for this moment is to consider using Magnolia CMS instead of Liferay as portal / cms framework.
 
 Paweł Zajączkowski
 
