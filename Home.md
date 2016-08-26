@@ -103,9 +103,11 @@ Some maven artifacts:
  https://mvnrepository.com/artifact/com.liferay.portal/com.liferay.portal.kernel/2.0.0
 
 There are some examples of integration on GitHub: 
+
 https://github.com/search?utf8=%E2%9C%93&q=liferay+spring
 
 This one looks decent, but it’s for 6.2 version: 
+
 https://github.com/psvehla/liferay-spring-mvc-portlet
 
 # Proof of Concept
