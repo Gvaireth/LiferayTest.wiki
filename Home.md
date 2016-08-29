@@ -106,6 +106,10 @@ There are some examples of integration on GitHub:
 
 https://github.com/search?utf8=%E2%9C%93&q=liferay+spring
 
+Example:
+
+https://github.com/vernaillen/liferay7-springmvc-portlet
+
 This one looks decent, but it’s for 6.2 version: 
 
 https://github.com/psvehla/liferay-spring-mvc-portlet
