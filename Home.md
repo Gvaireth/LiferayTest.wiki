@@ -138,6 +138,9 @@ Approximate steps I performed are as follows:
 * Display something that uses some interesting Liferay specific features
 * Integrate with database via Hibernate framework
 
+##Problems
+* com.liferay.portal.kernel.servlet.PluginContextListener is not annotated with @WebListener, so it can't be added programmatically as listener. Well done guys at Liferay, well done...
+
 # Tools
 
 There is a Liferay plugin for Eclipse (Liferay IDE 3.0.0), adding some new project options, new perspectives and migration from 6 to 7 problems view (if their only view is for problems, it’s not a good sign…)
