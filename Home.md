@@ -139,7 +139,8 @@ Approximate steps I performed are as follows:
 * Integrate with database via Hibernate framework
 
 ##Problems
-* com.liferay.portal.kernel.servlet.PluginContextListener is not annotated with @WebListener, so it can't be added programmatically as listener. Well done guys at Liferay, well done...
+* com.liferay.portal.kernel.servlet.PluginContextListener is not annotated with @WebListener, so it can't be added programmatically as listener.
+* Adding PluginContextListener to class apth causes npe on Tomcat startup at com.liferay.portal.kernel.util.ClassLoaderPool.register(ClassLoaderPool.java:87)
 
 # Tools
 
