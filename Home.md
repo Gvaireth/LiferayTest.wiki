@@ -69,7 +69,11 @@ http://liferayiseasy.blogspot.com/
 
 http://www.liferaysavvy.com/
 
+## GitHub
 
+Spring portlet mvc without Liferay
+
+https://github.com/exo-addons/sample-springmvc-portlet
 
 # Spring Integration
 
