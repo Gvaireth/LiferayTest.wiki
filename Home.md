@@ -138,7 +138,9 @@ Approximate steps I performed are as follows:
 * Add javax.portlet dependency to pom
 * Create PortletController class (unused for now)
 * Create ViewController class with render and action mappings via annotations 
-* Create init.jsp
+* Create init.jsp, first.jsp and second.jsp under views directory
+* Add jstl dependency to pom
+
 
 ## Todo
 * Display something using actual portlet instead of Spring MVC
