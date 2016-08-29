@@ -136,6 +136,7 @@ Approximate steps I performed are as follows:
 * Create portlet.xml under WEB-INF
 * Create spring-portlet.xml Under WEB-INF
 * Add javax.portlet dependency to pom
+* Create PortletController class
 
 ## Todo
 * Display something using actual portlet instead of Spring MVC
