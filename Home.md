@@ -140,7 +140,7 @@ Approximate steps I performed are as follows:
 
 ##Problems
 * com.liferay.portal.kernel.servlet.PluginContextListener is not annotated with @WebListener, so it can't be added programmatically as listener.
-* Adding PluginContextListener to class apth causes npe on Tomcat startup at com.liferay.portal.kernel.util.ClassLoaderPool.register(ClassLoaderPool.java:87), there is a bug for that: https://issues.liferay.com/browse/LPS-62198, but it's not fixed in 2.0.0 release from march 2016 
+* Adding PluginContextListener to class apth causes npe on Tomcat startup at com.liferay.portal.kernel.util.ClassLoaderPool.register(ClassLoaderPool.java:87), there is a bug for that: https://issues.liferay.com/browse/LPS-62198, but it's not fixed in 2.0.0 release from march 2016, nor in 2.8.0 release from august
 
 # Tools
 
