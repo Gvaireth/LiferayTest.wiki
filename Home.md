@@ -73,13 +73,19 @@ http://www.liferaysavvy.com/
 
 # Spring Integration
 
-Liferay has its own mvc framework, but can be used with Spring instead. An example hello world tutorial regarding Liferays MVC with maven: 
+Liferay has its own mvc framework, but can be used with Spring instead. 
+
+## YouTube materials
+
+An example hello world tutorial regarding Liferays MVC with maven: 
 
 https://www.youtube.com/watch?v=INZWuhOhzMw
 
 Example tutorial on Spring MVC integration (low quality audio and burdensome accent though): 
 
 https://www.youtube.com/watch?v=P8H4CvL4mzA
+
+## Blogs
 
 Spring MVC integration articles / tutorials / guides:
 
@@ -101,6 +107,8 @@ Reportedly, it’s difficult or impossible to integrate Liferay with Spring boot
 
 Some maven artifacts:
  https://mvnrepository.com/artifact/com.liferay.portal/com.liferay.portal.kernel/2.0.0
+
+## GitHub
 
 There are some examples of integration on GitHub: 
 
